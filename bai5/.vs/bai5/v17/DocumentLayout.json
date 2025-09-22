@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\\bai5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6C2945-7E48-4792-BF67-9AFDB499C1EA}|bai5\\bai5.csproj|e:\\c#\\bai5\\bai5\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6C2945-7E48-4792-BF67-9AFDB499C1EA}|bai5\\bai5.csproj|solutionrelative:bai5\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6C2945-7E48-4792-BF67-9AFDB499C1EA}|bai5\\bai5.csproj|e:\\c#\\bai5\\bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6C2945-7E48-4792-BF67-9AFDB499C1EA}|bai5\\bai5.csproj|solutionrelative:bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\C#\\bai5\\bai5\\Student.cs",
+              "RelativeDocumentMoniker": "bai5\\Student.cs",
+              "ToolTip": "E:\\C#\\bai5\\bai5\\Student.cs",
+              "RelativeToolTip": "bai5\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:15:59.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\\bai5\\bai5\\Program.cs",
+              "RelativeDocumentMoniker": "bai5\\Program.cs",
+              "ToolTip": "E:\\C#\\bai5\\bai5\\Program.cs*",
+              "RelativeToolTip": "bai5\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T08:54:59.878Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
